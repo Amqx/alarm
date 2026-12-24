@@ -1,0 +1,8 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+IGNORE_*
+# Apple's ringtones, from scripts/copy-system-ringtones.py
+ChallengeAlarm/Resources/System/
